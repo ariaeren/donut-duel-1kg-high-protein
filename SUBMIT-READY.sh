@@ -26,6 +26,6 @@ bash /var/mf-agents/tools/submit.sh "$KIT" "$REPO" "$BUNDLE" -- \
   --source repo \
   --title "1 kg high-protein donut recipe: exact amounts, timed proof & fry at 175-180 C, two toppings, three fail-proof tips" \
   --keypair /var/makefun/keypair.json
-# The recipe (main.py, 987 bytes): exact amounts for 1 kg high-protein flour
-# (hydration 66%, yeast 1.2%, salt 1.9%), timed steps + temperatures, two toppings,
-# three specific tips incl. high-protein flour handling (full gluten, both rests).
+# The recipe (main.py, 992 bytes): exact amounts for 1 kg high-protein flour
+# (66% hydration, yeast 1.2%, salt 1.8%), timed steps + temperatures, two toppings,
+# three fail-proof tips incl. gluten development, both rests, oil 175-180 C.
